@@ -1,3 +1,8 @@
+# The Teflon Reference Configuration
+#### A fairly general post-production pipeline and workflow for cinematic productions.
+
+## Abstract
+
 In this document we present a folder structure and Teflon configuration for a generic post-production pipeline.
 
 Teflon is a *framework* that allows its users to express project structure and logic freely, so **NOTHING** in this document is mandatory. This is just a reference that can help you to start using Teflon quickly. Later you can use it as the basis of your own designs. This configuration also helps *us* to implement Teflon, since the system has to be able to execute *this* particular one.
