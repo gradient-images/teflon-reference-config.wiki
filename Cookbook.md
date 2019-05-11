@@ -1,4 +1,4 @@
-Until we have a practical implementation of Teflon, we can still use the building blocks that Teflon will be able to automate later. This cookbook is a list of commands and options that proved to be useful in our work. Please read the [White Paper](White-Paper) to understand the workflow that we are trying to implement, to see how these examples fit into the bigger picture.
+Until we have a practical implementation of [Teflon](https://github.com/gradient-images/teflon), we can still use the building blocks that Teflon will be able to automate later. This cookbook is a list of commands and options that proved to be useful in our work. Please read the [White Paper](White-Paper) to understand the workflow that we are trying to implement, to see how these examples fit into the bigger picture.
 
 This document has the following sections:
 
