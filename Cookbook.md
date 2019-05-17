@@ -2,8 +2,8 @@ Until we have a practical implementation of [Teflon](https://github.com/gradient
 
 This document has the following sections:
 
-1. [FFmpeg Recepies](#ffmpeg-recepies-1)
-1. [OIIOtool Recepies](#oiiotool-recepies-1)
+1. [FFmpeg Recepies](#ffmpeg-recepies)
+1. [OIIOtool Recepies](#oiiotool-recepies)
 
 ## FFmpeg Recepies
 
