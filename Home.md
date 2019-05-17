@@ -1,4 +1,4 @@
-# Teflon Reference Configuration
+# Teflon Reference Config Wiki
 
 **The whole Wiki is under heavy development.** It is presented here only to promote discussion about the design.
 
